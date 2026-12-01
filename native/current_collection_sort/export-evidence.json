@@ -1,0 +1,13 @@
+{
+  "source": "assets/sc/ui.sc",
+  "sourceSha256": "5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+  "version": 6,
+  "exports": 2,
+  "clips": 6,
+  "shapes": 4,
+  "elements": 10,
+  "matrices": 6,
+  "colors": 1,
+  "unresolved": [],
+  "runtimeParityVerified": false
+}
