@@ -1,0 +1,218 @@
+{
+  "status": "immutable-source-backed-native-data-package",
+  "key": "frogs",
+  "package": "shop_tab_buttons/frogs/8545360c89389e38e1b46ccc49c888c0bd3c77e02fce5d4a1c65c91b6029764a",
+  "contentHash": "8545360c89389e38e1b46ccc49c888c0bd3c77e02fce5d4a1c65c91b6029764a",
+  "contentHashSeed": {
+    "key": "frogs",
+    "root": "button_navi_shop",
+    "sourceScSha256": "4a4e2ef43823b7a2f950e28061ade34e125a0f66f7c2532dad15306f1aee2808",
+    "sourceUiSha256": "860b4ff392e5ef7ec13a9f96f60931aacfd9770ceac5db3b22ca71fccf32b376",
+    "graphSha256WithRelativeAtlasPaths": "c251b3330c893d412d775df2c33cebbab65a9b79775440441b7639a0f36dccc3",
+    "atlases": [
+      {
+        "index": 0,
+        "sha256": "303d3cbdbc5de9696893798ed7ec45778155afccbb764a0ee017e1e4f33e1b80",
+        "bytes": 35314,
+        "decodedRgbaSha256": "8c630684a2e0ed60edeb208fb88ead0a3fd5925312a37c035f566d62bca54083",
+        "unwrappedPayloadKtxSha256": "d7ec21f870fd1e0eea8d42e9408a11b422e35de715c85cddfe3c1c1544ead041",
+        "straightAlphaSha256": "78581a41112e7aad4e40a6f6f462d0e4e8afb8921b8a7207c76a77fd80f0bb26",
+        "straightAlphaBytes": 37838,
+        "straightAlphaMetrics": {
+          "webpSha256": "78581a41112e7aad4e40a6f6f462d0e4e8afb8921b8a7207c76a77fd80f0bb26",
+          "webpBytes": 37838,
+          "losslessRoundTripOfConvertedPixels": true,
+          "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+          "rePremultiplyError": {
+            "max": 0,
+            "mean": 0.0,
+            "samples": 266544,
+            "sampleUnit": "RGB channels with nonzero alpha"
+          },
+          "transparentPixelCount": 34644,
+          "clampedRgbChannelCount": 0
+        }
+      }
+    ]
+  },
+  "ui": {
+    "path": "0b2d70db-af23-423a-89e6-2e26774dd512_bazaar_tab_button_time_limited_3_frogs.ui",
+    "sha256": "860b4ff392e5ef7ec13a9f96f60931aacfd9770ceac5db3b22ca71fccf32b376",
+    "config": {
+      "id": "bazaar_tab_button_time_limited_3",
+      "priority": 3,
+      "sc_file_source": "ChronosScFile",
+      "sc_file": "shop_tab_frogs.sc",
+      "export_name": "button_navi_shop",
+      "copy_configs": [
+        "bazaar_tab_button_default"
+      ],
+      "bindings": {
+        "me": {
+          "path": ""
+        }
+      }
+    },
+    "sourceSc": "48684127-9370-4781-b801-8ad5156f57f6_shop_tab_frogs.sc",
+    "sourceScSha256": "4a4e2ef43823b7a2f950e28061ade34e125a0f66f7c2532dad15306f1aee2808",
+    "remoteScPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/48684127-9370-4781-b801-8ad5156f57f6_shop_tab_frogs.sc",
+    "remoteScSha256": "4a4e2ef43823b7a2f950e28061ade34e125a0f66f7c2532dad15306f1aee2808",
+    "remoteUiPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/0b2d70db-af23-423a-89e6-2e26774dd512_bazaar_tab_button_time_limited_3_frogs.ui",
+    "remoteUiSha256": "860b4ff392e5ef7ec13a9f96f60931aacfd9770ceac5db3b22ca71fccf32b376"
+  },
+  "rootExport": "button_navi_shop",
+  "rootFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "childIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "childIndices": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    }
+  ],
+  "reachable": {
+    "objects": 36,
+    "clips": 16,
+    "shapes": 12,
+    "texts": 5,
+    "modifiers": 3,
+    "textures": 1
+  },
+  "atlasProvenance": [
+    {
+      "index": 0,
+      "decodedPng": "shop_tab_frogs_000.png",
+      "unwrappedPayloadOffset": 30240,
+      "unwrappedPayloadLength": 125060,
+      "unwrappedPayloadKtxSha256": "d7ec21f870fd1e0eea8d42e9408a11b422e35de715c85cddfe3c1c1544ead041",
+      "decodedRgbaSha256": "8c630684a2e0ed60edeb208fb88ead0a3fd5925312a37c035f566d62bca54083",
+      "width": 246,
+      "height": 502,
+      "webpSha256": "303d3cbdbc5de9696893798ed7ec45778155afccbb764a0ee017e1e4f33e1b80",
+      "webpBytes": 35314,
+      "losslessRgbaRoundTrip": true,
+      "straightAlpha": {
+        "webpSha256": "78581a41112e7aad4e40a6f6f462d0e4e8afb8921b8a7207c76a77fd80f0bb26",
+        "webpBytes": 37838,
+        "losslessRoundTripOfConvertedPixels": true,
+        "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+        "rePremultiplyError": {
+          "max": 0,
+          "mean": 0.0,
+          "samples": 266544,
+          "sampleUnit": "RGB channels with nonzero alpha"
+        },
+        "transparentPixelCount": 34644,
+        "clampedRgbChannelCount": 0
+      }
+    }
+  ],
+  "graph": {
+    "path": "shop_tab_buttons/frogs/8545360c89389e38e1b46ccc49c888c0bd3c77e02fce5d4a1c65c91b6029764a/ui.json",
+    "sha256": "e8282f5d01264fd0634e3d54fb3d9757d0f720aba2ec9473cef14b1a815b24ad",
+    "bytes": 47340
+  },
+  "renderedSourceFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/frogs/idle.png",
+      "sha256": "03f78768911c45188d8eefeaf0ae4e4d2c94ebd488563f59d7f8f22c9fe987b7",
+      "size": [
+        185,
+        64
+      ],
+      "offset": [
+        -84.0,
+        -27.0
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/frogs/ready.png",
+      "sha256": "b7887f360f35d301eacf504649009e535a298299c8405fe294d1182b1b53c0da",
+      "size": [
+        181,
+        65
+      ],
+      "offset": [
+        -75.0,
+        -27.0
+      ]
+    }
+  ],
+  "scope": {
+    "capturedCacheArtOnly": true,
+    "noRuntimeSelectionImplied": true,
+    "accountFreeNewFlagsAdded": false,
+    "note": "The source graph includes its authored notification art and empty text nodes. The four .ui configs contain no FREE/NEW account or offer flags; no such flags were added."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "bindings": {
+    "idle": {
+      "clip": "idle",
+      "end": 28,
+      "faceExport": "kaze_def_still",
+      "faceField": "IdleFace",
+      "faceFreezeFrame": -1,
+      "faceReference": "KazeStill",
+      "fadeSeconds": 0.1,
+      "field": "IdleAnim",
+      "file": "kaze_geisha_idle.glb",
+      "frameCount": 29,
+      "frameRate": 30.0,
+      "looping": true,
+      "poseOnly": false,
+      "reference": "GeishaIdle",
+      "sourceEnd": 28,
+      "sourceStart": 0,
+      "speed": 1,
+      "start": 0
+    },
+    "profile": {
+      "clip": "profile",
+      "end": 0,
+      "faceExport": "kaze_def_still",
+      "faceField": "ProfileFace",
+      "faceFreezeFrame": 0,
+      "faceReference": "KazeStill",
+      "fadeSeconds": 0.0,
+      "field": "ProfileAnim",
+      "file": "kaze_portrait.glb",
+      "frameCount": 1,
+      "frameRate": 0.0,
+      "looping": false,
+      "poseOnly": true,
+      "reference": "GeishaProfile",
+      "sourceEnd": 1,
+      "sourceStart": 1,
+      "speed": 1,
+      "start": 0
+    }
+  },
+  "build": {
+    "sha": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+    "version": "70.647.1"
+  }
+}

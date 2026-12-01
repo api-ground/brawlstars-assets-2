@@ -1,0 +1,48 @@
+{
+  "bindings": {
+    "idle": {
+      "clip": "idle",
+      "end": 23,
+      "faceExport": "kenji_def_still",
+      "faceField": "IdleFace",
+      "faceFreezeFrame": -1,
+      "faceReference": "KenjiStill",
+      "fadeSeconds": 0.2,
+      "field": "IdleAnim",
+      "file": "samurai_idle.glb",
+      "frameCount": 24,
+      "frameRate": 30.0,
+      "looping": true,
+      "poseOnly": false,
+      "reference": "SamuraiIdle",
+      "sourceEnd": 23,
+      "sourceStart": 1,
+      "speed": 1,
+      "start": 1
+    },
+    "profile": {
+      "clip": "profile",
+      "end": 0,
+      "faceExport": "kenji_def_still",
+      "faceField": "ProfileFace",
+      "faceFreezeFrame": 0,
+      "faceReference": "KenjiStill",
+      "fadeSeconds": 0.0,
+      "field": "ProfileAnim",
+      "file": "samurai_portrait.glb",
+      "frameCount": 1,
+      "frameRate": 0.0,
+      "looping": true,
+      "poseOnly": true,
+      "reference": "SamuraiProfile",
+      "sourceEnd": 49,
+      "sourceStart": 49,
+      "speed": 1,
+      "start": 0
+    }
+  },
+  "build": {
+    "sha": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+    "version": "70.647.1"
+  }
+}

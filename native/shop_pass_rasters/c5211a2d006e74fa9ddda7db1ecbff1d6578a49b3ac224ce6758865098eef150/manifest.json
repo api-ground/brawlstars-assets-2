@@ -1,0 +1,715 @@
+{
+  "schemaVersion": 1,
+  "build": {
+    "version": "70.647.1",
+    "fingerprint": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+    "apkSha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88"
+  },
+  "sourceGraph": {
+    "path": "/assets/native/vault_pass_screen/ui.json",
+    "sha256": "f88fbad292c38f4767e89cae9b1ff3a72337b4685fd444fafcf409fc53cf8cd6",
+    "sourceSha256": "b18637de41b817123ee3084770021aa9966f0dd007e02cc263dc7eec611487a2",
+    "root": "panel_vault_pass",
+    "rootId": 3261
+  },
+  "renderer": {
+    "bundleSha256": "80aae55be800023afe7f33fc5a443b4df6d8ee0f493a0859719fb30dae2a9b04",
+    "sourceHashes": {
+      "render/shop-pass-portraits.ts": "eaf8f46c64fccd47a617e9daf90c000c340e46183475876bbd67d90dbc423b89",
+      "render/presentation.ts": "92b7fda51c1269078521070c1e12dd4741bc247f1c08d95d931a1937e82043c9",
+      "render/skin-actors.ts": "2f6d6947428c4db8bf7a03e2d92dcc0ccd4848dfd90d0b336aadcf218f6b993d",
+      "render/skin-actor-packages.ts": "dec71ca14d9951668be1a00bd6a6ede70c2f7d7464f6f53179e04017e70531bb",
+      "render/buffies-actors.ts": "87bdb37337102a05e391a4399008ffd7de7df9ac0830b590d75a8b2541b96a26",
+      "render/native-animation.ts": "e4259af1507aeccfff9c22a60f104f8c112334eeb817d003fb414afefe4b1a5f",
+      "render/models.ts": "7cc8de5c892f39d2ae6d559c1ba8d7361e2ca2ea76294023ee35ee8b350becc9",
+      "ui/shop-pass-animation.ts": "597f3ac969ef03888f150ece532786fe94cd94199d451aa6ccf09e02d373da01"
+    },
+    "instrumentedChunk": {
+      "path": "/assets/shop-pass-portraits-BvgK5IDG.js",
+      "originalSha256": "356632f9c6cdcecae7b2383a907e43b5b8c8427d651c92923602600fab2b6500",
+      "responseSha256": "b4e8d0116b1d0f7a7f2cecaa2a179849ba5af27d6e641ecadfed5a34a107bc9b",
+      "substitution": {
+        "from": "this.renderer.setPixelRatio(1)",
+        "to": "this.renderer.setPixelRatio(window.__passRasterDensityByCall[window.__passRasterDensityIndex++])",
+        "count": 1
+      },
+      "captureEntrySha256": "80aae55be800023afe7f33fc5a443b4df6d8ee0f493a0859719fb30dae2a9b04",
+      "captureRunnerSha256": "be0b9d39db237563f4fcd9840f8d644dd561f272fb34f2ad0dcbbfb9cccfa86b"
+    }
+  },
+  "sourceInputs": [
+    {
+      "path": "/assets/game-data.json",
+      "sha256": "13e2fc76cfc897022cf57f163ed8d01da8f9303fc8cea6c5a1adface8244f8dc",
+      "bytes": 11043538
+    },
+    {
+      "path": "/assets/native/buffies/delivery.json",
+      "sha256": "4defddc0b83dccb024bee0003713f76b114015867985398eadc9a3b4332c9682",
+      "bytes": 1422412
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/actors/GeishaDefault/package.json",
+      "sha256": "e5bd42da10ba51da047b4c8f523eabe3c0e02ac1dd03702b30548f09e00f404b",
+      "bytes": 17784
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/actors/SamuraiDefault/package.json",
+      "sha256": "356e0257235725f872e8dbe0ca468b744b6de3b1d94aa8ff419df2305f16d436",
+      "bytes": 17977
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/GeishaDefault/native-animation-manifest.json",
+      "sha256": "5ac25e73d2c5ad1b127f916468ec8c01b77bc6506c42b42f728802d1d278b7f2",
+      "bytes": 1081
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/GeishaDefault/native-face-manifest.json",
+      "sha256": "ce0b3697e8fe0ba6dddb4932c4c8a07b1976cadaf2b8209e27d298cc74866f78",
+      "bytes": 762
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/GeishaDefault/native-material-manifest.json",
+      "sha256": "50560bf8e8941c65e62d6b6b5416fe9fe9243b67e9501686726b4b27b5f2a311",
+      "bytes": 12198
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/GeishaDefault/standalone-manifest.json",
+      "sha256": "f0e32fbd0a6deba452ca3dbc559c4479be3ce2cddb9de91d674dc0b6fa26447f",
+      "bytes": 372
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/SamuraiDefault/native-animation-manifest.json",
+      "sha256": "ac002b92066cde3d727693c3286882289f1c931fcc730739b2301e813f6a0ca0",
+      "bytes": 1088
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/SamuraiDefault/native-face-manifest.json",
+      "sha256": "757f302dec96b049befaf31be85e657f9373ed1924f8b808e618c475a8e5a04c",
+      "bytes": 767
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/SamuraiDefault/native-material-manifest.json",
+      "sha256": "4cc6f223eb77231d787af4de4d95edc2c6cc4c3e2094ffa73d0244052db9e79b",
+      "bytes": 14162
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/manifests/SamuraiDefault/standalone-manifest.json",
+      "sha256": "0d89572d248f391b09d3658fe294cd386f8f6cc9286b3467c94bbb93e7f9afba",
+      "bytes": 374
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/01e3f097f0a11264930cda526a9295f917be62fd0ed1b547f3c6260e9179cb51",
+      "sha256": "01e3f097f0a11264930cda526a9295f917be62fd0ed1b547f3c6260e9179cb51",
+      "bytes": 5011
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/046c9a829e901117eff185e65d138fc93b649f2d6eda56aa7f28dc6ad53254ee",
+      "sha256": "046c9a829e901117eff185e65d138fc93b649f2d6eda56aa7f28dc6ad53254ee",
+      "bytes": 1150804
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/186bae16b242230fede77570ca326c4ec40daf6c31aba05ebd43b0b95917783f",
+      "sha256": "186bae16b242230fede77570ca326c4ec40daf6c31aba05ebd43b0b95917783f",
+      "bytes": 1488132
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/1b85b9e23dd466a27b5ea2201ca755a922ff4f91073a781d252436efa7293386",
+      "sha256": "1b85b9e23dd466a27b5ea2201ca755a922ff4f91073a781d252436efa7293386",
+      "bytes": 790712
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/2dd3183ff517537899fad34f7a2f9f6b215c9a3e1b5db5bd4ffe93921b0a7e55",
+      "sha256": "2dd3183ff517537899fad34f7a2f9f6b215c9a3e1b5db5bd4ffe93921b0a7e55",
+      "bytes": 26374
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/94256d38f7c2f73b92cbbcc711faf9cc1ad67fda1a49d5ad12dc24b59b73bf7f",
+      "sha256": "94256d38f7c2f73b92cbbcc711faf9cc1ad67fda1a49d5ad12dc24b59b73bf7f",
+      "bytes": 353554
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/a7e2c827e346911957191637d7d1e7e6a1773fe5af52e607e0c45f07b50d6e91",
+      "sha256": "a7e2c827e346911957191637d7d1e7e6a1773fe5af52e607e0c45f07b50d6e91",
+      "bytes": 18244
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/ad2e766bf5d53817113a544bf10701b36c9c48cf5e2e3e1af0f9b274ece97a49",
+      "sha256": "ad2e766bf5d53817113a544bf10701b36c9c48cf5e2e3e1af0f9b274ece97a49",
+      "bytes": 7194
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/b84220f3d745cdcdfe30ba736e221fcdb05e70a893c5eb40d05d0d53efa96a75",
+      "sha256": "b84220f3d745cdcdfe30ba736e221fcdb05e70a893c5eb40d05d0d53efa96a75",
+      "bytes": 8934
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/cfbb2c131e671a078116d1d356d1dee0b067a6c02b86623e80a215bb45161bf2",
+      "sha256": "cfbb2c131e671a078116d1d356d1dee0b067a6c02b86623e80a215bb45161bf2",
+      "bytes": 352169
+    },
+    {
+      "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/resources/d646eb3749e96cbfc082cfc3183cbd381e4087dedad6ea98699e17c638bbdbcc",
+      "sha256": "d646eb3749e96cbfc082cfc3183cbd381e4087dedad6ea98699e17c638bbdbcc",
+      "bytes": 3887
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/actors/BullDudeMiamiVice/package.json",
+      "sha256": "bba8708202b6aafb7b6cfa6fed30c242054d0c320b6fba26b875674b045d3f4d",
+      "bytes": 20543
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/manifests/BullDudeMiamiVice/native-animation-manifest.json",
+      "sha256": "42013bc3a77c3adc92aa052def58c002016ac8fc6ef2a07608c223ba76c5c818",
+      "bytes": 8776
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/manifests/BullDudeMiamiVice/native-face-manifest.json",
+      "sha256": "2f05ee14a7d192a42c093344c2f941e5d411cff8e845b51391a474da83987049",
+      "bytes": 2087
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/manifests/BullDudeMiamiVice/native-material-manifest.json",
+      "sha256": "baabaeb637532255e7c772824ef98b3dc49626342fd7af01d22e0cde232e0e49",
+      "bytes": 15132
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/manifests/BullDudeMiamiVice/standalone-manifest.json",
+      "sha256": "79a2a14883333c2a82e961cfcde79489a663e77fc3fac9842e7839596d28b61e",
+      "bytes": 775
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/077f5ab96ce499e7a61936b8cc5f10bfc14702ce1f14c9cbc34bd75a486143af",
+      "sha256": "077f5ab96ce499e7a61936b8cc5f10bfc14702ce1f14c9cbc34bd75a486143af",
+      "bytes": 35532
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+      "sha256": "805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+      "bytes": 8912
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/8ebbe89704cc2f9732a1f579f20d9f68a3fd7a4ec27979f17b248e02783dc382",
+      "sha256": "8ebbe89704cc2f9732a1f579f20d9f68a3fd7a4ec27979f17b248e02783dc382",
+      "bytes": 1896100
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/9fe76b7bc603aa6d82841d84d354bfeeb87a2474455855596976d0c0c9815325",
+      "sha256": "9fe76b7bc603aa6d82841d84d354bfeeb87a2474455855596976d0c0c9815325",
+      "bytes": 1115202
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/b44352c36016496463e799cad807d98e9aec79768624b3d8e4f8c5a576409718",
+      "sha256": "b44352c36016496463e799cad807d98e9aec79768624b3d8e4f8c5a576409718",
+      "bytes": 75715
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+      "sha256": "c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+      "bytes": 26352
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/dcf3a979584b449da1bab21660645cd51024b2a002a77cd8c726931f574a9ce0",
+      "sha256": "dcf3a979584b449da1bab21660645cd51024b2a002a77cd8c726931f574a9ce0",
+      "bytes": 387248
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+      "sha256": "f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+      "bytes": 7172
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/resources/fe276516f981312d8d79f56a70ab04cd4c9afd3dbb70611b92421a8492168741",
+      "sha256": "fe276516f981312d8d79f56a70ab04cd4c9afd3dbb70611b92421a8492168741",
+      "bytes": 838085
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/actors/DeadMariachiMiamiVice/package.json",
+      "sha256": "6fb85d701dbe525c8b6bbd6a373cf7b1f5289a01a5bb34edfc34a3a6221957f6",
+      "bytes": 20242
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/manifests/DeadMariachiMiamiVice/native-animation-manifest.json",
+      "sha256": "6eb41a17f1d24f62c9e990286abc3b4a6ab80f188daf6401c74697115120829b",
+      "bytes": 8785
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/manifests/DeadMariachiMiamiVice/native-face-manifest.json",
+      "sha256": "e0e1b2b72918784044bba912286dacedfe4420a29dc405f9b885bb6bea0ea2db",
+      "bytes": 2091
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/manifests/DeadMariachiMiamiVice/native-material-manifest.json",
+      "sha256": "e6ff69c68ca9205db63909c7ee6bbd69d1d91d0cd27538f6f0cebb0a812160ea",
+      "bytes": 14962
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/manifests/DeadMariachiMiamiVice/standalone-manifest.json",
+      "sha256": "4d3e48e1249a0f49ac8d42edc729bc565f913af607738b637af034daf006a379",
+      "bytes": 785
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/197f9a12ef7668aa0d21ba6d108d1e0a2d5804e1c3f431962555c9f37688d388",
+      "sha256": "197f9a12ef7668aa0d21ba6d108d1e0a2d5804e1c3f431962555c9f37688d388",
+      "bytes": 358372
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/1ca118f6b225108577b29f53862b79f67310601568ff097e4fed36a8a7bde8c1",
+      "sha256": "1ca118f6b225108577b29f53862b79f67310601568ff097e4fed36a8a7bde8c1",
+      "bytes": 2086800
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/313faaef514f62ccf55359f2df56667f00761aa117f078b1c91f781e3ee844a9",
+      "sha256": "313faaef514f62ccf55359f2df56667f00761aa117f078b1c91f781e3ee844a9",
+      "bytes": 82409
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+      "sha256": "805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+      "bytes": 8912
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/9fe76b7bc603aa6d82841d84d354bfeeb87a2474455855596976d0c0c9815325",
+      "sha256": "9fe76b7bc603aa6d82841d84d354bfeeb87a2474455855596976d0c0c9815325",
+      "bytes": 1115202
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+      "sha256": "c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+      "bytes": 26352
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/f17721cfd0094f5549be3664a71f7467c18986fbd7bd4f651796768c4c52b1fa",
+      "sha256": "f17721cfd0094f5549be3664a71f7467c18986fbd7bd4f651796768c4c52b1fa",
+      "bytes": 18222
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+      "sha256": "f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+      "bytes": 7172
+    },
+    {
+      "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/resources/fe276516f981312d8d79f56a70ab04cd4c9afd3dbb70611b92421a8492168741",
+      "sha256": "fe276516f981312d8d79f56a70ab04cd4c9afd3dbb70611b92421a8492168741",
+      "bytes": 838085
+    },
+    {
+      "path": "/assets/native/texts.json",
+      "sha256": "c01d4a16a867e127fc7239ce0b87042abc5282f8d064c333307076d29eec9a3a",
+      "bytes": 1174066
+    },
+    {
+      "path": "/assets/native/vault_pass_screen/ui.json",
+      "sha256": "f88fbad292c38f4767e89cae9b1ff3a72337b4685fd444fafcf409fc53cf8cd6",
+      "bytes": 13863131
+    }
+  ],
+  "sourcePinOnlyInputs": [
+    {
+      "path": "/assets/buffies/bundle.json",
+      "sha256": "857fc8a5ba0a181452c22f7d85337e2c57210dfca71423ab9693a118434a087b",
+      "observedOn5174": false,
+      "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+    },
+    {
+      "path": "/assets/buffies/actors.json",
+      "sha256": "7318e43cc742ffa10f0eddc1c2106fd87deea01d1473129322c4ca2a6c37d8f5",
+      "observedOn5174": false,
+      "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+    },
+    {
+      "path": "/assets/buffies/animations.json",
+      "sha256": "9f2e8ec79d58622f527d5ab005ce864a5f7b546031c90705c229b19ba64675f5",
+      "observedOn5174": false,
+      "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+    }
+  ],
+  "portraits": [
+    {
+      "graphPath": "panel_vault_pass/bp_vault_anim/skin_set_1/hero_area_1/hero_ph",
+      "field": {
+        "id": 1250,
+        "left": -2,
+        "top": -2,
+        "right": 318,
+        "bottom": 320
+      },
+      "image": {
+        "path": "/assets/native/shop_pass_rasters/c5211a2d006e74fa9ddda7db1ecbff1d6578a49b3ac224ce6758865098eef150/01-panel_vault_pass__bp_vault_anim__skin_set_1__hero_area_1__hero_ph.png",
+        "sha256": "3b54a5afb3fc4d481ff4ddb115972d028f9c1512c26d707b39c0c672ec4beaf4",
+        "rgbaSha256": "46dde935851dad7d34a45a4b3930763ee609d61cb9c263bf7d43cce5c1f733b0",
+        "width": 492,
+        "height": 2664,
+        "samplingDensity": 1.533283683238551,
+        "idealPixelRatio": 1.533283683238551
+      },
+      "placement": {
+        "x": -2,
+        "y": -2,
+        "width": 321,
+        "height": 1738
+      },
+      "actorSource": {
+        "id": "DeadMariachiMiamiVice",
+        "kind": "skin",
+        "skinId": "DeadMariachiMiamiVice",
+        "brawlerId": "poco",
+        "character": "DeadMariachi",
+        "displayedSkinSet": 1,
+        "localizedTitleTid": "TID_MIAMI_VICE_POCO_SKIN",
+        "characterName": "DeadMariachi",
+        "skinName": "DeadMariachiMiamiVice",
+        "skinConfName": "DeadMariachiMiamiVice",
+        "pose": {
+          "field": "ProfileAnim",
+          "reference": "PocoMiamiViceProfile",
+          "action": "profile"
+        },
+        "packageInput": {
+          "path": "/assets/native/skin_actor_batches/recovered_extras/688aca94c5712ac75309c3c1c81fe55442fd00298026c68050eaaef7dd9090a4/actors/DeadMariachiMiamiVice/package.json",
+          "sha256": "6fb85d701dbe525c8b6bbd6a373cf7b1f5289a01a5bb34edfc34a3a6221957f6"
+        },
+        "graphPath": "panel_vault_pass/bp_vault_anim/skin_set_1/hero_area_1/hero_ph",
+        "passSource": {
+          "sourceCsv": "research/native/pass-inputs/apk/csv_client/bp_purchase_popup.csv",
+          "sourceRow": "season56",
+          "frameLabel": "56",
+          "presentationContext": "home"
+        },
+        "localizedText": {
+          "baked": false,
+          "policy": "Native TextField/TID values remain runtime localized."
+        }
+      }
+    },
+    {
+      "graphPath": "panel_vault_pass/bp_vault_anim/skin_set_2/hero_area_1/hero_ph",
+      "field": {
+        "id": 1250,
+        "left": -2,
+        "top": -2,
+        "right": 318,
+        "bottom": 320
+      },
+      "image": {
+        "path": "/assets/native/shop_pass_rasters/c5211a2d006e74fa9ddda7db1ecbff1d6578a49b3ac224ce6758865098eef150/02-panel_vault_pass__bp_vault_anim__skin_set_2__hero_area_1__hero_ph.png",
+        "sha256": "d9c9b0ece430be13d5a3e4b31aadeafba22f1781c26e62e93d3a65c66997b7d5",
+        "rgbaSha256": "bbdd12cf2100742c3936bb72081eb9eba6cec9ef583b3e6925dfecddc4fab988",
+        "width": 490,
+        "height": 507,
+        "samplingDensity": 1.533283683238551,
+        "idealPixelRatio": 1.533283683238551
+      },
+      "placement": {
+        "x": -2,
+        "y": -6,
+        "width": 320,
+        "height": 331
+      },
+      "actorSource": {
+        "id": "BullDudeMiamiVice",
+        "kind": "skin",
+        "skinId": "BullDudeMiamiVice",
+        "brawlerId": "bull",
+        "character": "BullDude",
+        "displayedSkinSet": 2,
+        "localizedTitleTid": "TID_MIAMI_VICE_BULL_SKIN",
+        "characterName": "BullDude",
+        "skinName": "BullDudeMiamiVice",
+        "skinConfName": "BullDudeMiamiVice",
+        "pose": {
+          "field": "ProfileAnim",
+          "reference": "BullMiamiViceProfile",
+          "action": "profile"
+        },
+        "packageInput": {
+          "path": "/assets/native/skin_actor_batches/recovered_extras/18569eef4106196b451fb401f0a2cae391345357a0d03be1ba130cefc9789840/actors/BullDudeMiamiVice/package.json",
+          "sha256": "bba8708202b6aafb7b6cfa6fed30c242054d0c320b6fba26b875674b045d3f4d"
+        },
+        "graphPath": "panel_vault_pass/bp_vault_anim/skin_set_2/hero_area_1/hero_ph",
+        "passSource": {
+          "sourceCsv": "research/native/pass-inputs/apk/csv_client/bp_purchase_popup.csv",
+          "sourceRow": "season56",
+          "frameLabel": "56",
+          "presentationContext": "home"
+        },
+        "localizedText": {
+          "baked": false,
+          "policy": "Native TextField/TID values remain runtime localized."
+        }
+      }
+    },
+    {
+      "graphPath": "panel_vault_pass/bp_vault_anim/brawler_2/hero_area_1/hero_ph",
+      "field": {
+        "id": 1250,
+        "left": -2,
+        "top": -2,
+        "right": 318,
+        "bottom": 320
+      },
+      "image": {
+        "path": "/assets/native/shop_pass_rasters/c5211a2d006e74fa9ddda7db1ecbff1d6578a49b3ac224ce6758865098eef150/03-panel_vault_pass__bp_vault_anim__brawler_2__hero_area_1__hero_ph.png",
+        "sha256": "644ab2665bd2a33f95c4d13f503125b6f8327ec273f60ddb9bde438e8dd054ea",
+        "rgbaSha256": "ec8bcab5f99c1737d1bada6cf8a934e419933ab937077a26e368a144e15b6592",
+        "width": 682,
+        "height": 473,
+        "samplingDensity": 1.4225537655875087,
+        "idealPixelRatio": 1.4225537655875087
+      },
+      "placement": {
+        "x": -2,
+        "y": -2,
+        "width": 480,
+        "height": 333
+      },
+      "actorSource": {
+        "id": "SamuraiDefault",
+        "kind": "brawler",
+        "actorPackageId": "SamuraiDefault",
+        "brawlerId": "samurai",
+        "character": "Samurai",
+        "profileAnimation": "SamuraiProfile",
+        "packagePath": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/actors/SamuraiDefault/package.json",
+        "packageSha256": "356e0257235725f872e8dbe0ca468b744b6de3b1d94aa8ff419df2305f16d436",
+        "characterName": "Samurai",
+        "skinName": "SamuraiDefault",
+        "skinConfName": "SamuraiDefault",
+        "pose": {
+          "field": "ProfileAnim",
+          "reference": "SamuraiProfile",
+          "action": "profile"
+        },
+        "packageInput": {
+          "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/actors/SamuraiDefault/package.json",
+          "sha256": "356e0257235725f872e8dbe0ca468b744b6de3b1d94aa8ff419df2305f16d436"
+        },
+        "graphPath": "panel_vault_pass/bp_vault_anim/brawler_2/hero_area_1/hero_ph",
+        "passSource": {
+          "sourceCsv": "research/native/pass-inputs/apk/csv_client/bp_purchase_popup.csv",
+          "sourceRow": "season56",
+          "frameLabel": "56",
+          "presentationContext": "home"
+        },
+        "localizedText": {
+          "baked": false,
+          "policy": "Native TextField/TID values remain runtime localized."
+        }
+      }
+    },
+    {
+      "graphPath": "panel_vault_pass/bp_vault_anim/brawler_1/hero_area_1/hero_ph",
+      "field": {
+        "id": 1250,
+        "left": -2,
+        "top": -2,
+        "right": 318,
+        "bottom": 320
+      },
+      "image": {
+        "path": "/assets/native/shop_pass_rasters/c5211a2d006e74fa9ddda7db1ecbff1d6578a49b3ac224ce6758865098eef150/04-panel_vault_pass__bp_vault_anim__brawler_1__hero_area_1__hero_ph.png",
+        "sha256": "44249fe5a5ed3ae84ab835a3dfce2c52573d03517b00b3613aa32c59feee4b2d",
+        "rgbaSha256": "ae170c5e2185096edc9ae10b70b10834ca31864459fe220513874f7a91b97f0c",
+        "width": 966,
+        "height": 995,
+        "samplingDensity": 1.5997216338291764,
+        "idealPixelRatio": 1.5997216338291764
+      },
+      "placement": {
+        "x": -123,
+        "y": -2,
+        "width": 604,
+        "height": 622
+      },
+      "actorSource": {
+        "id": "GeishaDefault",
+        "kind": "brawler",
+        "actorPackageId": "GeishaDefault",
+        "brawlerId": "kaze",
+        "character": "Geisha",
+        "profileAnimation": "GeishaProfile",
+        "packagePath": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/actors/GeishaDefault/package.json",
+        "packageSha256": "e5bd42da10ba51da047b4c8f523eabe3c0e02ac1dd03702b30548f09e00f404b",
+        "characterName": "Geisha",
+        "skinName": "GeishaDefault",
+        "skinConfName": "GeishaDefault",
+        "pose": {
+          "field": "ProfileAnim",
+          "reference": "GeishaProfile",
+          "action": "profile"
+        },
+        "packageInput": {
+          "path": "/assets/native/shop_pass_portraits/165472d389c6bba8a853840cd8a5b23a2b2a49c843e0ad38a8a961b4b79a47b5/actors/GeishaDefault/package.json",
+          "sha256": "e5bd42da10ba51da047b4c8f523eabe3c0e02ac1dd03702b30548f09e00f404b"
+        },
+        "graphPath": "panel_vault_pass/bp_vault_anim/brawler_1/hero_area_1/hero_ph",
+        "passSource": {
+          "sourceCsv": "research/native/pass-inputs/apk/csv_client/bp_purchase_popup.csv",
+          "sourceRow": "season56",
+          "frameLabel": "56",
+          "presentationContext": "home"
+        },
+        "localizedText": {
+          "baked": false,
+          "policy": "Native TextField/TID values remain runtime localized."
+        }
+      }
+    },
+    {
+      "graphPath": "panel_vault_pass/bp_vault_anim/buddy_2/hero_area_1/hero_ph",
+      "field": {
+        "id": 1250,
+        "left": -2,
+        "top": -2,
+        "right": 318,
+        "bottom": 320
+      },
+      "image": {
+        "path": "/assets/native/shop_pass_rasters/c5211a2d006e74fa9ddda7db1ecbff1d6578a49b3ac224ce6758865098eef150/05-panel_vault_pass__bp_vault_anim__buddy_2__hero_area_1__hero_ph.png",
+        "sha256": "31bbe6a079e64fe775715bbaf8d8ef18d92c9968cd5d3d8e48345def43c554ee",
+        "rgbaSha256": "9cd6aa400943309be64f4e739a7edc23ed6e5b23b53df72352874af521060c8d",
+        "width": 948,
+        "height": 963,
+        "samplingDensity": 2.9644259659107774,
+        "idealPixelRatio": 2.9644259659107774
+      },
+      "placement": {
+        "x": -2,
+        "y": -2,
+        "width": 320,
+        "height": 325
+      },
+      "actorSource": {
+        "id": "buffies_1437",
+        "kind": "buffie",
+        "skinIndex": 1437,
+        "character": "GunslingerBuddy",
+        "ownerCharacter": "Gunslinger",
+        "localizedTitle": {
+          "baked": false,
+          "runtimeNameTid": "owner character TID",
+          "categoryTidPath": "panel_vault_pass/bp_vault_anim/buddy_2/brawler_name/TID_ACCESSORY"
+        },
+        "brawlerId": "colt",
+        "characterName": "GunslingerBuddy",
+        "skinName": "GunslingerBuddyGadget",
+        "skinConfName": "GunslingerBuddyDefault",
+        "modelPath": "/assets/buffies/models/buffies_1437.glb",
+        "pose": {
+          "field": "ProfileAnim",
+          "reference": "ColtBuffyDefaultIdle",
+          "action": "profile"
+        },
+        "actorSourcePins": [
+          {
+            "path": "/assets/buffies/bundle.json",
+            "sha256": "857fc8a5ba0a181452c22f7d85337e2c57210dfca71423ab9693a118434a087b",
+            "observedOn5174": false,
+            "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+          },
+          {
+            "path": "/assets/buffies/actors.json",
+            "sha256": "7318e43cc742ffa10f0eddc1c2106fd87deea01d1473129322c4ca2a6c37d8f5",
+            "observedOn5174": false,
+            "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+          },
+          {
+            "path": "/assets/buffies/animations.json",
+            "sha256": "9f2e8ec79d58622f527d5ab005ce864a5f7b546031c90705c229b19ba64675f5",
+            "observedOn5174": false,
+            "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+          }
+        ],
+        "graphPath": "panel_vault_pass/bp_vault_anim/buddy_2/hero_area_1/hero_ph",
+        "passSource": {
+          "sourceCsv": "research/native/pass-inputs/apk/csv_client/bp_purchase_popup.csv",
+          "sourceRow": "season56",
+          "frameLabel": "56",
+          "presentationContext": "home"
+        },
+        "localizedText": {
+          "baked": false,
+          "policy": "Native TextField/TID values remain runtime localized."
+        }
+      }
+    },
+    {
+      "graphPath": "panel_vault_pass/bp_vault_anim/buddy_1/hero_area_1/hero_ph",
+      "field": {
+        "id": 1250,
+        "left": -2,
+        "top": -2,
+        "right": 318,
+        "bottom": 320
+      },
+      "image": {
+        "path": "/assets/native/shop_pass_rasters/c5211a2d006e74fa9ddda7db1ecbff1d6578a49b3ac224ce6758865098eef150/06-panel_vault_pass__bp_vault_anim__buddy_1__hero_area_1__hero_ph.png",
+        "sha256": "21e3c3af92897011ef4cb420371338ae7b7bcfb1b96a496c51a615172670274c",
+        "rgbaSha256": "3d0425302ca4b318f3d1544214e753814e785ed7e86e671b2bc7657e91c8de45",
+        "width": 1066,
+        "height": 1083,
+        "samplingDensity": 3.3336218737531453,
+        "idealPixelRatio": 3.3336218737531453
+      },
+      "placement": {
+        "x": -2,
+        "y": -2,
+        "width": 320,
+        "height": 325
+      },
+      "actorSource": {
+        "id": "buffies_1436",
+        "kind": "buffie",
+        "skinIndex": 1436,
+        "character": "ShotgunGirlBuddy",
+        "ownerCharacter": "ShotgunGirl",
+        "localizedTitle": {
+          "baked": false,
+          "runtimeNameTid": "owner character TID",
+          "categoryTidPath": "panel_vault_pass/bp_vault_anim/buddy_1/buddy_name/TID_ITEM_NAME_OVERCHARGE"
+        },
+        "brawlerId": "shelly",
+        "characterName": "ShotgunGirlBuddy",
+        "skinName": "ShotgunGirlBuddyHC",
+        "skinConfName": "ShotgunGirlBuddyHC",
+        "modelPath": "/assets/buffies/models/buffies_1436.glb",
+        "pose": {
+          "field": "ProfileAnim",
+          "reference": "ShellyKeychainDefaultIdle",
+          "action": "profile"
+        },
+        "actorSourcePins": [
+          {
+            "path": "/assets/buffies/bundle.json",
+            "sha256": "857fc8a5ba0a181452c22f7d85337e2c57210dfca71423ab9693a118434a087b",
+            "observedOn5174": false,
+            "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+          },
+          {
+            "path": "/assets/buffies/actors.json",
+            "sha256": "7318e43cc742ffa10f0eddc1c2106fd87deea01d1473129322c4ca2a6c37d8f5",
+            "observedOn5174": false,
+            "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+          },
+          {
+            "path": "/assets/buffies/animations.json",
+            "sha256": "9f2e8ec79d58622f527d5ab005ce864a5f7b546031c90705c229b19ba64675f5",
+            "observedOn5174": false,
+            "verification": "SHA-256 matched the archived BUFFIES_ACTOR_BUILD package pin; excluded from live response capture."
+          }
+        ],
+        "graphPath": "panel_vault_pass/bp_vault_anim/buddy_1/hero_area_1/hero_ph",
+        "passSource": {
+          "sourceCsv": "research/native/pass-inputs/apk/csv_client/bp_purchase_popup.csv",
+          "sourceRow": "season56",
+          "frameLabel": "56",
+          "presentationContext": "home"
+        },
+        "localizedText": {
+          "baked": false,
+          "policy": "Native TextField/TID values remain runtime localized."
+        }
+      }
+    }
+  ]
+}

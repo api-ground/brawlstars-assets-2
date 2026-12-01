@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "scripts/publish_skin_selector_scenes.py",
+  "apkSha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88",
+  "sources": {
+    "ui.sc": "5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+    "buddy.sc": "9f54d2067fe07aa6e724b8e8f3c7821b32b24bf4f730b505be48e2094297a9da"
+  },
+  "pins": {
+    "standard": {
+      "path": "/assets/native/skin-selector-scenes/ui-5d84a93ecfd3b617-buddy-9f54d2067fe07aa6/standard/ui.json",
+      "sha256": "409b8c8d0378aa6a86d6918c8e41e862569ffe6fe241b2a370daf65df054bebe",
+      "sourceSha256": "5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "roots": [
+        "hero_screen_hud_bottom_left",
+        "skin_selector_item_container"
+      ]
+    },
+    "popup": {
+      "path": "/assets/native/skin-selector-scenes/ui-5d84a93ecfd3b617-buddy-9f54d2067fe07aa6/popup/ui.json",
+      "sha256": "84b07ce1c58194f6c97e3c0fab499d056c8838a66f3761ed67b85d27083d474d",
+      "sourceSha256": "9f54d2067fe07aa6e724b8e8f3c7821b32b24bf4f730b505be48e2094297a9da",
+      "roots": [
+        "screen_area",
+        "skin_selector_popup_screen_hud_top",
+        "skin_selector_popup_screen_hud_bottom",
+        "random_skin_screen_hud_bottom_left",
+        "skin_selector_item_container_buddy"
+      ]
+    }
+  },
+  "runtimeParityVerified": false,
+  "files": [
+    {
+      "file": "popup/ui.json",
+      "sha256": "84b07ce1c58194f6c97e3c0fab499d056c8838a66f3761ed67b85d27083d474d",
+      "bytes": 79201
+    },
+    {
+      "file": "standard/ui.json",
+      "sha256": "409b8c8d0378aa6a86d6918c8e41e862569ffe6fe241b2a370daf65df054bebe",
+      "bytes": 79508
+    }
+  ]
+}
