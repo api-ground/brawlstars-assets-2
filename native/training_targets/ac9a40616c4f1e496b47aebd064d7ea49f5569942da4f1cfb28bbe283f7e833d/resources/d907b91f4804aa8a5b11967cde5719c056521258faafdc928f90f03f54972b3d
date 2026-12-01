@@ -1,0 +1,182 @@
+[
+  {
+    "blendMode": 4,
+    "constants": [
+      "DIFFUSE",
+      "LIGHTMAP",
+      "SPECULAR"
+    ],
+    "doubleSided": false,
+    "name": "character_mat",
+    "shader": "uber",
+    "variables": {
+      "floatVectors": {
+        "ambient": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clipPlane": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "colorize": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "colorizeTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "diffuse": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emission": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emissionTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "opacityTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "specular": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "stencilScaleOffset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stencilTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "floats": {
+        "opacity": 1.0
+      },
+      "textures": {
+        "diffuseTex": "sc3d/bot_fast_melee_tex.sctx#repeat",
+        "lightmapDiffuse": "sc3d/menu_diffuse_lightmap.sctx#repeat",
+        "lightmapSpecular": "sc3d/menu_specular_lightmap.sctx#repeat",
+        "specularTex": "sc3d/bot_fast_melee_tex.sctx#repeat"
+      }
+    }
+  },
+  {
+    "blendMode": 4,
+    "constants": [
+      "DIFFUSE",
+      "LIGHTMAP",
+      "SPECULAR"
+    ],
+    "doubleSided": false,
+    "name": "character_metal_mat",
+    "shader": "uber",
+    "variables": {
+      "floatVectors": {
+        "ambient": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clipPlane": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "colorize": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "colorizeTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "diffuse": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emission": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emissionTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "opacityTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "specular": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "stencilScaleOffset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stencilTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "floats": {
+        "opacity": 1.0
+      },
+      "textures": {
+        "diffuseTex": "sc3d/bot_fast_melee_tex.sctx#repeat",
+        "lightmapDiffuse": "sc3d/menu_metal_diffuse_lightmap.sctx#repeat",
+        "lightmapSpecular": "sc3d/menu_metal_specular_lightmap.sctx#repeat",
+        "specularTex": "sc3d/bot_fast_melee_tex.sctx#repeat"
+      }
+    }
+  }
+]
