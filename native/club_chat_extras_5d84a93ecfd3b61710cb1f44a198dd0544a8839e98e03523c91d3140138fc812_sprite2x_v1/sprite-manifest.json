@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "derivedFrom": {
+    "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+    "sourceUiJsonSha256": "99b49f941559c437963e4814b3a117b585341aaf6e9af4dfbe22d590a8abe4d8",
+    "sourceSC": "assets/sc/ui.sc",
+    "sourceSCHa256": "5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812"
+  },
+  "rasterizer": "scripts/rasterize_native_shapes.py",
+  "rasterScale": 2,
+  "shapes": {
+    "185": {
+      "kind": "reused",
+      "sourcePackage": "ranked_track",
+      "sourceUiJsonSha256": "eed2af2f084647c129799cfa804f0f23a4ee2b86fdada25fecd32e67e8202891",
+      "spritePath": "/assets/native/recruit_road/shapes/185.webp",
+      "spriteSha256": "60e953e1cc279f847dd480cc83da09888086a9a2299e407d5cd0c559427d25cc",
+      "shapeCommandsSha256": "d08f004db4792f6bf025146f046c53761c57405279f7d1899d25e86b3a04d50b",
+      "textureSha256s": [
+        "4358f6e0b2288538bc69b3e33d8c445b00e84fad26f47390ff471576c6bb3d78"
+      ]
+    },
+    "2478": {
+      "kind": "reused",
+      "sourcePackage": "ranked_track",
+      "sourceUiJsonSha256": "eed2af2f084647c129799cfa804f0f23a4ee2b86fdada25fecd32e67e8202891",
+      "spritePath": "/assets/native/ranked_track/shapes/2478.webp",
+      "spriteSha256": "54a213ab4b96b1fdbb072d73af41bd6d500aa686d29d7cb216030f176f4b721f",
+      "shapeCommandsSha256": "9d4ff06b45fe4a93b0987c01ac359953b94246396d610fea3cd6296362753f17",
+      "textureSha256s": [
+        "408c20eeee439d08cbd8e0c7c91d08ef66140188e1f959c0a4832ab6e16a7be6"
+      ]
+    },
+    "2479": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/2479.webp",
+      "spriteSha256": "f58ac678541a61415c021997c5bfe9955cefb9cb1cb1225e8ce4bfa24c2d64c0",
+      "shapeCommandsSha256": "a0fc82dfc7ded42488250b8307e2a5090d1d62a2c06b29dfd2e1a9bc48504506",
+      "textureSha256s": [
+        "76aaa2bb1cc901e4d7774a941cbeb950568c36511997244dbe2b08b6f0fe0828"
+      ]
+    },
+    "2816": {
+      "kind": "reused",
+      "sourcePackage": "friendly",
+      "sourceUiJsonSha256": "7458ab491edcfb6ace6a98627401ea0978673796e1a13435e99742db35464920",
+      "spritePath": "/assets/native/friendly/shapes/2816.webp",
+      "spriteSha256": "89d129a39ab5fc0ae1d700ffeedd6054eea3f1c81502d7bb32651356dbee37a6",
+      "shapeCommandsSha256": "7b1804e8230c800eb1d8130635d50db37850e6887e9955ec13a501ad2dba59a5",
+      "textureSha256s": [
+        "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366"
+      ]
+    },
+    "4913": {
+      "kind": "reused",
+      "sourcePackage": "inbox",
+      "sourceUiJsonSha256": "6986707d392725f804145113ab88f112e41759db824939d25bfd1ebd7e2803df",
+      "spritePath": "/assets/native/mapmaker/shapes/4913.webp",
+      "spriteSha256": "92ccb0dad481e7adcaed0af83f4968e8c967dc0ae222ae5f1135c12024e60ceb",
+      "shapeCommandsSha256": "05eb3e5ad728bc75794856249d528e033732e15e514ee23a416917a5b38ec708",
+      "textureSha256s": [
+        "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366"
+      ]
+    },
+    "5965": {
+      "kind": "reused",
+      "sourcePackage": "combat_hud",
+      "sourceUiJsonSha256": "85962ba04d32969c176de6593d42cf27ea99ab5305399527139a4252bbe27b70",
+      "spritePath": "/assets/native/combat_hud/shapes/5965.webp",
+      "spriteSha256": "67c5b4d54cf474f77b9489979b2d9fc3e6114b1a1c64bcd5f52581aa95e4eee9",
+      "shapeCommandsSha256": "6756fa416b0af37b6bad970ef1847fef827a7cc9d7b84cc5517e456f884bc80c",
+      "textureSha256s": [
+        "1b317b19bd832cffea171be675ee6cf3b25bbec73195962e0f6c719fd4895901"
+      ]
+    },
+    "7663": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/7663.webp",
+      "spriteSha256": "d6ed599ace12a38ea6be697e7b8da8c039f7f4b72f9e9fa42d8ff596d5a38814",
+      "shapeCommandsSha256": "2c082250ece8991e5ef7a07c66b2584d81b6bb9ff794c202041bb366eecf01ef",
+      "textureSha256s": [
+        "76aaa2bb1cc901e4d7774a941cbeb950568c36511997244dbe2b08b6f0fe0828"
+      ]
+    },
+    "7665": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/7665.webp",
+      "spriteSha256": "1866cde22437f91e01d3064f63e2446a107b49636d037994261ef0d80c07b379",
+      "shapeCommandsSha256": "bd07c9db42e1e1efbf8e3f5f3f4235e1cde69986e1833f8388eb62eea39e118b",
+      "textureSha256s": [
+        "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366"
+      ]
+    },
+    "7666": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/7666.webp",
+      "spriteSha256": "eaea9c4aee1097b1cfb97aff2196f01021fd2641dbc85d3559056068560aeda6",
+      "shapeCommandsSha256": "888cf97b01e80b36e8cad3d173a83ba39311f13578bd2a573f301db0325d0883",
+      "textureSha256s": [
+        "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366"
+      ]
+    },
+    "27396": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/27396.webp",
+      "spriteSha256": "13c4e62cca72b44b4633dfe7c06ef46712aea0e595aa36cf5a39ee8ccbd56093",
+      "shapeCommandsSha256": "a90ac9ed1e8cc44b893aeba19f778f3334902c0f595b8c14fe4d3088707f6b5b",
+      "textureSha256s": [
+        "5aa8742e9b3bf42747a1d2856e6699c75ef85dbcba5938d60de8a190ca8cfb2d"
+      ]
+    },
+    "27485": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/27485.webp",
+      "spriteSha256": "2d26c0eb0cb42276d21f19e48813a08cc4abc6363a1686a0ed84081eaa231e4a",
+      "shapeCommandsSha256": "ee45137fd85dbdc0efb40bb47beb8d8c461aa4c33508c0c6c10adaff573a6c00",
+      "textureSha256s": [
+        "408c20eeee439d08cbd8e0c7c91d08ef66140188e1f959c0a4832ab6e16a7be6"
+      ]
+    },
+    "49359": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/49359.webp",
+      "spriteSha256": "ac1e8e96756a0229176be06998a08eff4f2eb7c1633fe2431ea4eff22896e2b8",
+      "shapeCommandsSha256": "c9cef792b35e94fa8abd9c0d444394db62c1ba0bf1a2cfa7f392f6a6ff774f3a",
+      "textureSha256s": [
+        "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366"
+      ]
+    },
+    "49365": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/49365.webp",
+      "spriteSha256": "b25abde1233dc8bb6340cbc5ba63cc549cf6a8a7885783b2a3d3afef31c69243",
+      "shapeCommandsSha256": "35ae9f8cdac31ce3e9db387a9a69a9b7512a28033d7ce8fae1dfcb015e351307",
+      "textureSha256s": [
+        "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366"
+      ]
+    },
+    "49374": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/49374.webp",
+      "spriteSha256": "acfb1285b4837e3133dd8e1f7c04663bd0fa65a0ff5830e7f8fd2c7583ff7397",
+      "shapeCommandsSha256": "e115dcee97691491daa0387d1578bb9accf0b952e293a6ddfc7c6ca658eb5e10",
+      "textureSha256s": [
+        "4358f6e0b2288538bc69b3e33d8c445b00e84fad26f47390ff471576c6bb3d78"
+      ]
+    },
+    "49375": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/49375.webp",
+      "spriteSha256": "1ce8a05a35a8180c27f765fd8480009ca0cbef574a555e1faf534e83b654fab4",
+      "shapeCommandsSha256": "65282fcb0630f653fe60b95811726354240cf5dc99d8595cbcb7f045cebb529a",
+      "textureSha256s": [
+        "1eed7f66cdd55196493a9d9b64855c763aa178515eee1ac59664e14274610366"
+      ]
+    },
+    "49376": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/49376.webp",
+      "spriteSha256": "9bed465fb2a008007c4c4232a262bd56e8a19bd858d782a8ad943d73850e0a96",
+      "shapeCommandsSha256": "6ef42ddb58c3a464167d79de415fad57a845001916b8b8c4cff634a8fb465cd0",
+      "textureSha256s": [
+        "1b317b19bd832cffea171be675ee6cf3b25bbec73195962e0f6c719fd4895901",
+        "4358f6e0b2288538bc69b3e33d8c445b00e84fad26f47390ff471576c6bb3d78"
+      ]
+    },
+    "49378": {
+      "kind": "rasterized-local",
+      "sourcePackage": "club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812",
+      "spritePath": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/shapes/49378.webp",
+      "spriteSha256": "de21bde72e979cd1d9e0da08bc8e3504c1a1e6390e4bfa78b2a43c7a1b8c2e4c",
+      "shapeCommandsSha256": "8973a6e984a4fc072049aac59d2955084c58d1228fa12c17702924f8e7cdba60",
+      "textureSha256s": [
+        "408c20eeee439d08cbd8e0c7c91d08ef66140188e1f959c0a4832ab6e16a7be6"
+      ]
+    }
+  },
+  "derivedGraph": {
+    "url": "/assets/native/club_chat_extras_5d84a93ecfd3b61710cb1f44a198dd0544a8839e98e03523c91d3140138fc812_sprite2x_v1/ui.json",
+    "sha256": "04e1eb4c9e23d9f65f29c8ce8de94f94ebf901960500e14a5aec6b6cb59b2df6",
+    "shapeCount": 17,
+    "reusedShapeCount": 5,
+    "rasterizedShapeCount": 12
+  }
+}
